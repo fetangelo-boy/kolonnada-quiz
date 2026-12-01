@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Квиз: какой бизнес на этаже 2 135 м² в Анапе? · ЖК «Колоннада»</title>
+<meta name="description" content="Пройдите квиз за 3 минуты и получите персональные сценарии использования коммерческого этажа 2 135,6 м² в центре Анапы, в 250 м от набережной.">
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239C6B30'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='36' fill='%23fff' text-anchor='middle'%3EК%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
+
+<style>
+  /* ============================================================
+     Дизайн-система лендинга «Колоннада» — те же токены
+     ============================================================ */
+  :root{
+    --bg:#F6F2EA;
+    --bg-alt:#EDE7DA;
+    --surface:#FFFFFF;
+    --ink:#201B14;
+    --ink-soft:#6F685B;
+    --accent:#9C6B30;
+    --accent-deep:#7A5220;
+    --accent-soft:#F0E6D3;
+    --deep:#191510;
+    --line:#E4DDCE;
+    --radius:18px;
+    --radius-s:12px;
+    --shadow:0 18px 50px -22px rgba(32,27,20,.28);
+    --maxw:1180px;
+    --font-ui:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --font-display:"Prata",Georgia,"Times New Roman",serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--font-ui);
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block;max-width:100%}
+
+  /* ---------- Шапка ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(246,242,234,.9);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{max-width:var(--maxw);margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+  .brand{display:flex;flex-direction:column;line-height:1.15}
+  .brand b{font-family:var(--font-display);font-weight:400;font-size:16px;letter-spacing:.01em}
+  .brand span{font-size:10.5px;color:var(--ink-soft);letter-spacing:.08em;text-transform:uppercase}
+  .nav-links{display:flex;align-items:center;gap:14px}
+  .nav-links a{font-size:14px;font-weight:500;color:var(--ink-soft);transition:color .18s ease}
+  .nav-links a:hover{color:var(--ink)}
+
+  /* ---------- Кнопки ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:15px 26px;border-radius:999px;font-weight:600;font-size:15.5px;
+    letter-spacing:.01em;cursor:pointer;border:1px solid transparent;font-family:var(--font-ui);
+    transition:transform .18s ease,background .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease;
+    white-space:nowrap;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 12px 28px -12px rgba(156,107,48,.55)}
+  .btn-primary:hover{background:var(--accent-deep)}
+  .btn-primary:disabled{background:#C9BCA6;box-shadow:none;cursor:not-allowed}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .btn-sm{padding:11px 20px;font-size:14px}
+
+  /* ---------- Экраны ---------- */
+  .screen{display:none;min-height:100vh}
+  .screen.active{display:block}
+
+  /* ---------- Интро ---------- */
+  .intro{position:relative;background:var(--deep);color:#fff;overflow:hidden}
+  .intro-grid{position:relative;max-width:var(--maxw);margin:0 auto;padding:150px 24px 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;min-height:100vh}
+  .intro::before{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,var(--deep) 30%,rgba(25,21,16,.72) 60%,rgba(25,21,16,.35) 100%);
+    z-index:1;
+  }
+  .intro-photo{position:absolute;inset:0}
+  .intro-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+  .intro-content{position:relative;z-index:2}
+  .kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#E4C38A;
+    border:1px solid rgba(228,195,138,.4);border-radius:999px;padding:8px 16px;margin-bottom:26px;
+  }
+  h1{font-family:var(--font-display);font-weight:400;font-size:clamp(30px,4.2vw,52px);line-height:1.16;letter-spacing:.005em;margin-bottom:22px;text-wrap:balance}
+  h1 em{font-style:normal;color:#E4C38A;white-space:nowrap}
+  .intro-sub{font-size:17.5px;color:rgba(255,255,255,.82);max-width:560px;margin-bottom:30px}
+  .intro-list{display:flex;flex-direction:column;gap:10px;margin-bottom:34px}
+  .intro-list li{display:flex;gap:11px;align-items:flex-start;font-size:15.5px;color:rgba(255,255,255,.85)}
+  .intro-list svg{flex:none;margin-top:3px}
+  .intro-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .intro-note{font-size:13px;color:rgba(255,255,255,.55)}
+  .intro-facts{
+    position:relative;z-index:2;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+    border-radius:var(--radius);padding:26px 28px;backdrop-filter:blur(6px);
+  }
+  .intro-facts h3{font-family:var(--font-display);font-weight:400;font-size:17px;margin-bottom:18px;color:#E4C38A}
+  .facts-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px}
+  .fact b{font-family:var(--font-display);font-weight:400;font-size:21px;display:block;line-height:1.2}
+  .fact span{font-size:12.5px;color:rgba(255,255,255,.62)}
+  .intro-facts .fact-link{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:13.5px;color:rgba(255,255,255,.66)}
+  .intro-facts .fact-link a{color:#E4C38A;border-bottom:1px dotted rgba(228,195,138,.5)}
+
+  /* ---------- Квиз ---------- */
+  .quiz-wrap{max-width:760px;margin:0 auto;padding:130px 24px 80px}
+  .quiz-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}
+  .quiz-step{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+  .quiz-back{background:none;border:none;cursor:pointer;font-family:var(--font-ui);font-size:13.5px;color:var(--ink-soft);display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;transition:color .15s ease,background .15s ease}
+  .quiz-back:hover{color:var(--ink);background:rgba(32,27,20,.05)}
+  .progress{height:5px;background:var(--bg-alt);border-radius:99px;overflow:hidden;margin-bottom:38px}
+  .progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-deep));border-radius:99px;transition:width .35s ease}
+  .q-title{font-family:var(--font-display);font-weight:400;font-size:clamp(24px,3.4vw,34px);line-height:1.25;margin-bottom:10px}
+  .q-hint{font-size:14.5px;color:var(--ink-soft);margin-bottom:30px}
+  .options{display:flex;flex-direction:column;gap:12px}
+  .opt{
+    position:relative;display:flex;align-items:center;gap:16px;text-align:left;width:100%;
+    background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);
+    padding:18px 22px;cursor:pointer;font-family:var(--font-ui);
+    transition:border-color .18s ease,background .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .opt:hover{border-color:var(--accent);transform:translateY(-1px);box-shadow:0 10px 26px -18px rgba(32,27,20,.35)}
+  .opt .check{
+    flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);
+    display:flex;align-items:center;justify-content:center;transition:all .18s ease;
+  }
+  .opt.multi .check{border-radius:8px}
+  .opt .check svg{opacity:0;transform:scale(.5);transition:all .18s ease}
+  .opt b{font-weight:600;font-size:16px;display:block;line-height:1.35}
+  .opt small{font-weight:400;font-size:13.5px;color:var(--ink-soft);display:block;line-height:1.45;margin-top:2px}
+  .opt.selected{border-color:var(--accent);background:linear-gradient(0deg,rgba(156,107,48,.06),rgba(156,107,48,.06)),var(--surface)}
+  .opt.selected .check{background:var(--accent);border-color:var(--accent)}
+  .opt.selected .check svg{opacity:1;transform:scale(1)}
+  .opt.dim{opacity:.45;pointer-events:none}
+  .quiz-footer{margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .multi-note{font-size:13px;color:var(--ink-soft)}
+  .quiz-footer .btn[hidden]{display:none}
+
+  /* ---------- Форма ---------- */
+  .form-wrap{max-width:620px;margin:0 auto;padding:130px 24px 90px}
+  .form-badge{
+    display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);color:var(--accent-deep);
+    font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    border-radius:999px;padding:8px 16px;margin-bottom:20px;
+  }
+  .form-title{font-family:var(--font-display);font-weight:400;font-size:clamp(24px,3.4vw,34px);line-height:1.25;margin-bottom:12px}
+  .form-sub{font-size:15.5px;color:var(--ink-soft);margin-bottom:28px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+  .chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:13px;color:var(--ink-soft)}
+  .chip b{color:var(--ink);font-weight:600}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-size:13.5px;font-weight:600;margin-bottom:7px}
+  .field label span{color:var(--accent-deep)}
+  .field label small{font-weight:400;color:var(--ink-soft)}
+  .field input{
+    width:100%;padding:14px 18px;border-radius:var(--radius-s);border:1.5px solid var(--line);
+    background:var(--surface);font-family:var(--font-ui);font-size:16px;color:var(--ink);
+    transition:border-color .18s ease,box-shadow .18s ease;
+  }
+  .field input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(156,107,48,.14)}
+  .field input.err{border-color:#B4482E;box-shadow:0 0 0 3px rgba(180,72,46,.12)}
+  .field .err-msg{display:none;font-size:12.5px;color:#B4482E;margin-top:5px}
+  .field .err-msg.show{display:block}
+  .consent{display:flex;gap:11px;align-items:flex-start;margin:22px 0 26px;cursor:pointer}
+  .consent input{flex:none;width:19px;height:19px;margin-top:2px;accent-color:var(--accent);cursor:pointer}
+  .consent span{font-size:13px;color:var(--ink-soft);line-height:1.5}
+  .consent span a{color:var(--accent-deep);border-bottom:1px dotted var(--accent)}
+  .consent.err span{color:#B4482E}
+  .form-note{margin-top:16px;font-size:12.5px;color:var(--ink-soft);text-align:center}
+
+  /* ---------- Отчёт ---------- */
+  .report{max-width:860px;margin:0 auto;padding:120px 24px 90px}
+  .report-hero{background:var(--deep);color:#fff;border-radius:22px;padding:44px 46px;margin-bottom:34px;position:relative;overflow:hidden}
+  .report-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(228,195,138,.22),transparent 70%)}
+  .report-hero .kicker{margin-bottom:18px}
+  .report-hero h2{font-family:var(--font-display);font-weight:400;font-size:clamp(23px,3vw,32px);line-height:1.25;margin-bottom:14px}
+  .report-hero p{font-size:15.5px;color:rgba(255,255,255,.8);max-width:640px}
+  .report-hero .chips{margin:20px 0 0}
+  .report-hero .chip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:rgba(255,255,255,.75)}
+  .report-hero .chip b{color:#E4C38A;font-weight:600}
+  .section{margin-bottom:40px}
+  .sec-label{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  .sec-num{
+    flex:none;width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent-deep);
+    font-family:var(--font-display);font-size:15px;display:flex;align-items:center;justify-content:center;
+  }
+  .sec-label h3{font-family:var(--font-display);font-weight:400;font-size:21.5px;line-height:1.3}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .card + .card{margin-top:12px}
+  .card h4{font-size:15.5px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:9px}
+  .card h4 .dot{flex:none;width:8px;height:8px;border-radius:2px;background:var(--accent);transform:rotate(45deg)}
+  .card p{font-size:14.5px;color:var(--ink-soft);line-height:1.65}
+  .note-strip{background:var(--accent-soft);border:1px solid #E4CBA4;border-radius:var(--radius-s);padding:15px 20px;font-size:14px;color:var(--accent-deep);line-height:1.55}
+  .loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .loc-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s);padding:16px 18px;font-size:14px;color:var(--ink-soft);line-height:1.55;display:flex;gap:10px;align-items:flex-start}
+  .loc-item svg{flex:none;margin-top:3px}
+  .zoning{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .zoning th{background:var(--bg-alt);text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);padding:12px 18px;font-weight:600}
+  .zoning td{padding:13px 18px;font-size:14.5px;border-top:1px solid var(--line);vertical-align:top}
+  .zoning td:first-child{white-space:nowrap;font-weight:700;color:var(--accent-deep)}
+  .zoning td:last-child{color:var(--ink-soft)}
+  .plan-note{display:flex;gap:16px;align-items:center;margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s);padding:14px 18px}
+  .plan-note img{width:96px;height:66px;object-fit:cover;border-radius:8px;flex:none}
+  .plan-note p{font-size:13px;color:var(--ink-soft);line-height:1.5}
+  .check-list{display:flex;flex-direction:column;gap:10px}
+  .check-item{display:flex;gap:13px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s);padding:14px 18px;font-size:14.5px;line-height:1.55}
+  .check-item .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent-deep);font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .risk{display:flex;gap:11px;align-items:flex-start;background:var(--surface);border-left:3px solid #C9A15A;border-radius:0 var(--radius-s) var(--radius-s) 0;padding:13px 18px;font-size:14px;color:var(--ink-soft);line-height:1.55}
+  .risk + .risk{margin-top:9px}
+  .next-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .next-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+  .next-item b{font-size:15px}
+  .next-item p{font-size:13.5px;color:var(--ink-soft);line-height:1.5}
+  .next-item a{color:var(--accent-deep);font-weight:600;font-size:14px;border-bottom:1px dotted var(--accent);align-self:flex-start}
+  .contact-panel{background:var(--deep);color:#fff;border-radius:22px;padding:40px 44px;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+  .contact-panel h3{font-family:var(--font-display);font-weight:400;font-size:23px;margin-bottom:10px}
+  .contact-panel > div > p{font-size:14.5px;color:rgba(255,255,255,.75);line-height:1.6}
+  .contact-list{display:flex;flex-direction:column;gap:10px}
+  .contact-list a{
+    display:flex;align-items:center;gap:13px;background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.16);border-radius:var(--radius-s);
+    padding:13px 18px;font-size:15px;font-weight:600;transition:background .18s ease;
+  }
+  .contact-list a:hover{background:rgba(255,255,255,.14)}
+  .contact-list svg{flex:none}
+  .contact-list small{display:block;font-weight:400;font-size:11.5px;color:rgba(255,255,255,.55);letter-spacing:.04em}
+  .report-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:36px 0 14px}
+  .report-actions .tip{font-size:12.5px;color:var(--ink-soft)}
+  .disclaimer{font-size:12px;color:var(--ink-soft);line-height:1.6;border-top:1px solid var(--line);padding-top:18px;margin-top:10px}
+
+  footer.site{border-top:1px solid var(--line);padding:26px 0 40px;background:var(--bg)}
+  footer.site .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-soft)}
+  footer.site a{border-bottom:1px dotted var(--accent)}
+
+  /* ---------- Печать / PDF ---------- */
+  @media print{
+    @page{size:A4;margin:13mm 12mm}
+    body{background:#fff;font-size:12.5px}
+    header,footer.site,.report-actions,.no-print{display:none!important}
+    .screen{display:none!important}
+    .screen.active{display:block!important}
+    .report{padding:0;max-width:none}
+    .report-hero{background:#fff!important;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:22px 24px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .report-hero p{color:var(--ink-soft)}
+    .report-hero .chip{background:var(--accent-soft);border-color:#E4CBA4;color:var(--ink)}
+    .report-hero .chip b{color:var(--accent-deep)}
+    .report-hero::after{display:none}
+    .kicker{color:var(--accent-deep);border-color:var(--accent)}
+    h1,h2,h3,.sec-label h3{font-size:16pt}
+    .section{break-inside:avoid-page;margin-bottom:22px}
+    .card,.loc-item,.check-item,.next-item,.note-strip,.risk{background:#fff;border-color:var(--line);box-shadow:none}
+    .contact-panel{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:22px 24px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .contact-panel h3{color:var(--ink)}
+    .contact-panel > div > p{color:var(--ink-soft)}
+    .contact-list a{background:var(--accent-soft);border-color:#E4CBA4;color:var(--ink)}
+    .contact-list small{color:var(--ink-soft)}
+    .zoning th{background:var(--bg-alt)}
+    .sec-num,.check-item .n{background:var(--accent-soft);color:var(--accent-deep)}
+    .intro{display:none!important}
+  }
+
+  /* ---------- Адаптив ---------- */
+  @media (max-width:920px){
+    .intro-grid{grid-template-columns:1fr;gap:36px;padding:120px 22px 56px}
+    .intro::before{background:linear-gradient(180deg,var(--deep) 34%,rgba(25,21,16,.82) 60%,rgba(25,21,16,.55) 100%)}
+    .contact-panel{grid-template-columns:1fr;padding:30px 26px}
+    .loc-grid,.next-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .nav{padding:0 18px;height:60px}
+    .nav-links a.to-site{display:none}
+    .quiz-wrap,.form-wrap{padding-top:100px}
+    .report{padding-top:96px}
+    .opt{padding:15px 16px;gap:12px}
+    .opt b{font-size:15px}
+    .opt small{font-size:12.5px}
+    .report-hero{padding:30px 24px}
+    .zoning td{padding:11px 13px;font-size:13.5px}
+    .zoning th{padding:10px 13px}
+    .facts-grid{grid-template-columns:1fr 1fr}
+    .btn{width:100%}
+    .quiz-footer{flex-direction:column-reverse}
+    .quiz-footer .btn{width:100%}
+    .intro-cta .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<!-- Yandex.Metrika -->
+<script type="text/javascript">
+  var METRIKA_ID = ''; // PASTE_YOUR_YANDEX_METRIKA_ID — номер счётчика вставляется на боевом домене
+  (function(m,e,t,r,i,k,a){
+    m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+  })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+  try{ if(METRIKA_ID){ ym(parseInt(METRIKA_ID,10), 'init', {clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true}); } }catch(e){}
+  function goal(name){ try{ if(window.ym && METRIKA_ID){ ym(parseInt(METRIKA_ID,10),'reachGoal',name); } }catch(e){} }
+</script>
+
+<header>
+  <div class="nav">
+    <div class="brand"><b>ЖК «Колоннада»</b><span>Анапа · квиз</span></div>
+    <div class="nav-links">
+      <a class="to-site" href="https://traders-reflections.ru/kolonnada/" target="_blank" rel="noopener">Об объекте</a>
+      <a class="btn btn-primary btn-sm" href="tel:+79141000538" onclick="goal('phone')">+7 914 100-05-38</a>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== ЭКРАН 1: ИНТРО ==================== -->
+<section class="screen active" id="screen-intro">
+  <div class="intro">
+    <div class="intro-photo"><img src="media/hero.jpg" alt="ЖК «Колоннада», Анапа"></div>
+    <div class="intro-grid">
+      <div class="intro-content">
+        <div class="kicker">Лид-квиз · 3 минуты · без обязательств</div>
+        <h1>Какой бизнес можно открыть на этаже <em>2&nbsp;135&nbsp;м²</em>&nbsp;у&nbsp;моря в&nbsp;Анапе?</h1>
+        <p class="intro-sub">Ответьте на 8 коротких вопросов — и получите персональные сценарии использования коммерческого этажа в центре города: для инвестиций, собственного бизнеса или аренды.</p>
+        <ul class="intro-list">
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8.2" stroke="#E4C38A" stroke-width="1.3"/><path d="M5.5 9.3l2.3 2.3 4.7-4.9" stroke="#E4C38A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>2–3 реалистичных сценария под ваш профиль и формат</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8.2" stroke="#E4C38A" stroke-width="1.3"/><path d="M5.5 9.3l2.3 2.3 4.7-4.9" stroke="#E4C38A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Схема зонирования шести помещений этажа</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8.2" stroke="#E4C38A" stroke-width="1.3"/><path d="M5.5 9.3l2.3 2.3 4.7-4.9" stroke="#E4C38A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Чек-лист вопросов перед покупкой или арендой</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8.2" stroke="#E4C38A" stroke-width="1.3"/><path d="M5.5 9.3l2.3 2.3 4.7-4.9" stroke="#E4C38A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Скачивание отчёта в PDF — одной кнопкой</li>
+        </ul>
+        <div class="intro-cta">
+          <button class="btn btn-primary" id="btn-start">Пройти квиз <span class="arr">→</span></button>
+          <span class="intro-note">Никаких обязательств.<br>Никакого спама.</span>
+        </div>
+      </div>
+      <aside class="intro-facts">
+        <h3>Объект в двух словах</h3>
+        <div class="facts-grid">
+          <div class="fact"><b>2 135,6 м²</b><span>шесть помещений, 2-й этаж</span></div>
+          <div class="fact"><b>4 м</b><span>высота потолков</span></div>
+          <div class="fact"><b>50 кВт</b><span>выделенная мощность</span></div>
+          <div class="fact"><b>250 м</b><span>до набережной Анапы</span></div>
+          <div class="fact"><b>6</b><span>помещений свободной планировки</span></div>
+          <div class="fact"><b>отдельные</b><span>входы, черновая отделка</span></div>
+        </div>
+        <div class="fact-link">Подробнее об объекте — на <a href="https://traders-reflections.ru/kolonnada/" target="_blank" rel="noopener">сайте-визитке</a></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ЭКРАН 2: ВОПРОСЫ ==================== -->
+<section class="screen" id="screen-quiz">
+  <div class="quiz-wrap">
+    <div class="quiz-top">
+      <span class="quiz-step" id="quiz-step">Вопрос 1 из 8</span>
+      <button class="quiz-back" id="btn-back" hidden>← Назад</button>
+    </div>
+    <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+    <h2 class="q-title" id="q-title"></h2>
+    <p class="q-hint" id="q-hint"></p>
+    <div class="options" id="options"></div>
+    <div class="quiz-footer">
+      <span class="multi-note" id="multi-note"></span>
+      <button class="btn btn-primary" id="btn-next" hidden>Далее <span class="arr">→</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ЭКРАН 3: ФОРМА ==================== -->
+<section class="screen" id="screen-form">
+  <div class="form-wrap">
+    <div class="form-badge">Отчёт сформирован</div>
+    <h2 class="form-title">Куда направить ваш персональный отчёт?</h2>
+    <p class="form-sub">Он откроется на экране сразу — а PDF-версию сможете скачать одной кнопкой и переслать партнёрам.</p>
+    <div class="chips" id="form-chips"></div>
+    <form id="lead-form" novalidate>
+      <div class="field">
+        <label for="f-name">Имя <small>(как к вам обращаться)</small></label>
+        <input type="text" id="f-name" autocomplete="name" placeholder="Например, Сергей">
+      </div>
+      <div class="field">
+        <label for="f-phone">Телефон <span>*</span></label>
+        <input type="tel" id="f-phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__">
+        <div class="err-msg" id="err-phone">Укажите корректный телефон — не короче 10 цифр.</div>
+      </div>
+      <div class="field">
+        <label for="f-email">E-mail <span>*</span> <small>(сюда придёт копия отчёта)</small></label>
+        <input type="email" id="f-email" autocomplete="email" placeholder="you@company.ru">
+        <div class="err-msg" id="err-email">Похоже, в адресе опечатка — проверьте e-mail.</div>
+      </div>
+      <label class="consent" id="consent-row">
+        <input type="checkbox" id="f-consent">
+        <span>Соглашаюсь с <a href="privacy.html" target="_blank" rel="noopener">обработкой персональных данных</a>. Данные не передаются третьим лицам; рассылки без согласия не отправляются.</span>
+      </label>
+      <button type="submit" class="btn btn-primary" id="btn-submit" style="width:100%">Получить персональный отчёт <span class="arr">→</span></button>
+      <p class="form-note">Отчёт носит информационный характер и не является публичной офертой.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ==================== ЭКРАН 4: ОТЧЁТ ==================== -->
+<section class="screen" id="screen-report">
+  <div class="report" id="report-root"><!-- рендерится скриптом --></div>
+</section>
+
+<footer class="site no-print">
+  <div class="wrap">
+    <span>Коммерческие помещения в ЖК «Колоннада», г. Анапа, ул. Кирова / Ленина, 84/9 · собственник АО «РИК Плюс»</span>
+    <span><a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a></span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   ДАННЫЕ КВИЗА
+   ============================================================ */
+const QUESTIONS = [
+  { id:'q1', multi:false, title:'Кто вы в этом проекте?', hint:'От этого зависит, какие сценарии войдут в ваш отчёт.',
+    options:[
+      { id:'investor', label:'Инвестор', sub:'Рассматриваю приобретение или аренду как инвестицию, для сдачи или перепродажи' },
+      { id:'operator', label:'Оператор', sub:'У меня действующий бизнес — ищу помещение под него' },
+      { id:'franchisee', label:'Франчайзи', sub:'Планирую открыть бизнес по франшизе или готовой модели' },
+      { id:'entrepreneur', label:'Предприниматель', sub:'Запускаю новый проект с нуля' },
+      { id:'consultant', label:'Консультант', sub:'Работаю с клиентами: брокер, консультант, девелопер' },
+    ]},
+  { id:'q2', multi:false, title:'Какой формат бизнеса вам ближе всего?', hint:'Если ещё не выбрали — отчёт покажет три самых устойчивых формата для этой локации.',
+    options:[
+      { id:'hotel', label:'Гостиница / апарт-формат' },
+      { id:'medical', label:'Медицина и здоровье', sub:'Клиника, стоматология, wellness' },
+      { id:'office', label:'Офисы / бизнес-центр' },
+      { id:'retail', label:'Торговля, сервис, шоурум' },
+      { id:'education', label:'Образование / детский центр' },
+      { id:'restaurant', label:'Ресторан / общественное пространство' },
+      { id:'unknown', label:'Ещё не выбрал', sub:'Хочу посмотреть сценарии' },
+    ]},
+  { id:'q3', multi:false, title:'Как вы рассматриваете этаж 2 135,6 м²?', hint:'Помещения можно объединить в единое пространство или разделить на самостоятельные блоки.',
+    options:[
+      { id:'single', label:'Единое пространство', sub:'Под один крупный проект' },
+      { id:'divide', label:'Разделить на блоки', sub:'Несколько самостоятельных зон или арендаторов' },
+      { id:'both', label:'Оба варианта', sub:'Нужно сравнение' },
+      { id:'undecided', label:'Пока не определился', sub:'Жду рекомендаций из отчёта' },
+    ]},
+  { id:'q4', multi:false, title:'Каков ориентир бюджета проекта?', hint:'Цены объекта не публикуются — этот вопрос только для понимания масштаба вашего проекта.',
+    options:[
+      { id:'b1', label:'До 25 млн ₽' },
+      { id:'b2', label:'25–60 млн ₽' },
+      { id:'b3', label:'60–120 млн ₽' },
+      { id:'b4', label:'Более 120 млн ₽', sub:'В том числе с участием партнёров' },
+      { id:'b5', label:'Ещё не определён', sub:'Собираю информацию' },
+    ]},
+  { id:'q5', multi:false, title:'Когда планируете принимать решение?', hint:'Помогает понять, насколько детальным должен быть следующий шаг.',
+    options:[
+      { id:'t1', label:'В ближайшие 3 месяца', sub:'Активно выбираю объект' },
+      { id:'t2', label:'В течение 6 месяцев' },
+      { id:'t3', label:'В течение года' },
+      { id:'t4', label:'Пока изучаю рынок', sub:'Горизонт не определён' },
+    ]},
+  { id:'q6', multi:true, max:3, title:'Что для вас важнее всего в объекте?', hint:'Отметьте до трёх приоритетов — отчёт сделает на них акцент.',
+    options:[
+      { id:'c_location', label:'Локация и поток гостей', sub:'250 м до набережной' },
+      { id:'c_zone', label:'Площадь и зонирование', sub:'Как делить 2 135,6 м²' },
+      { id:'c_eng', label:'Инженерия', sub:'Мощность 50 кВт, потолки 4 м, вентиляция' },
+      { id:'c_legal', label:'Юридическая чистота', sub:'Статус и документы по помещениям' },
+      { id:'c_deal', label:'Гибкость формата сделки', sub:'Покупка / аренда / иные форматы' },
+      { id:'c_econ', label:'Экономика проекта', sub:'Окупаемость, сезонная модель' },
+    ]},
+  { id:'q7', multi:false, title:'Если бы всё сложилось идеально — какой проект вы видите на этом этаже?', hint:'Вопрос о вашем видении: он помогает подобрать сценарии точнее.',
+    options:[
+      { id:'d_hotel', label:'Номерной фонд гостиницы или апарт-отеля' },
+      { id:'d_medical', label:'Медицинский или wellness-центр «под ключ»' },
+      { id:'d_office', label:'Деловой центр с представительскими офисами' },
+      { id:'d_retail', label:'Якорный торгово-сервисный блок' },
+      { id:'d_education', label:'Семейный / образовательный центр' },
+      { id:'d_mix', label:'Микс форматов', sub:'Якорь + сопутствующие сервисы' },
+    ]},
+  { id:'q8', multi:true, min:1, title:'Что приложить к вашему персональному отчёту?', hint:'Отметьте всё, что интересно — это бесплатно и ни к чему не обязывает.',
+    options:[
+      { id:'m_pdf', label:'PDF-презентацию объекта', sub:'Фотографии и схема этажа' },
+      { id:'m_check', label:'Чек-лист проверки помещения перед сделкой', sub:'Включён в отчёт' },
+      { id:'m_plans', label:'Планировки и технические параметры', sub:'Направим по запросу' },
+      { id:'m_visit', label:'Приглашение на осмотр', sub:'Центр Анапы, по договорённости' },
+      { id:'m_consult', label:'Короткую консультацию по моему проекту' },
+    ]},
+];
+
+/* ============================================================
+   ПРОФИЛИ И ФОРМАТЫ — содержание отчётов
+   ============================================================ */
+const PROFILES = {
+  investor: {
+    label:'Инвестор', icon:'📈',
+    summary:'Для инвестора этаж 2 135,6 м² — актив с двумя моделями дохода: единый якорный арендатор или деление на самостоятельные блоки с несколькими арендаторами.',
+    scenarios:[
+      {t:'Единый якорный арендатор', p:'Гостиница, медицинский центр или федеральная сеть снимают или выкупают этаж целиком: один договор, минимальное операционное участие, длинный срок — предсказуемый денежный поток. Этаж 2 135,6 м² единым контуром — редкий формат для центра Анапы.'},
+      {t:'Мультиарендная модель', p:'4–6 самостоятельных блоков с разными категориями арендаторов и разными сроками договоров: диверсификация вместо зависимости от одного якоря. Отдельные входы позволяют вести блоки независимо.'},
+      {t:'Апарт-схема', p:'Номерной фонд с посуточной сдачей апартаментов — модель «инвестиция + управление»: сезонный доход и возможность выхода через продажу актива целиком.'},
+    ],
+    checklist:[
+      'Подтверждение статуса помещений: нежилое назначение, площадь по документам.',
+      'Обременения, права третьих лиц, история объекта (дом сдан в 2012 году).',
+      'Экономика: ставки, индексация, сезонная модель спроса под выбранный сценарий.',
+      'Состояние инженерии под требования арендатора: 50 кВт, вентиляция, коммуникации.',
+      'Гибкость выхода: продажа целиком vs деление на блоки.',
+      'Правила дома: жилые башни, тихие часы, огороженная территория, паркинг.',
+      'Сценарий выхода из инвестиции: кто покупатель такого актива в Анапе.',
+    ]},
+  operator: {
+    label:'Оператор', icon:'🏢',
+    summary:'Для действующего бизнеса этаж — пространство, которое адаптируется под ваш процесс, а не наоборот: свободная планировка, потолки 4 м и отдельные входы дают свободу компоновки.',
+    scenarios:[
+      {t:'Перенос действующего формата целиком', p:'Переезд в центр Анапы усиливает существующий бизнес: новый поток с прогулочной оси к набережной и деловой среды центра. Черновая отделка позволяет спроектировать процесс «от стен», без подгонки под чужую планировку.'},
+      {t:'Формат под флагом вашего бренда', p:'Якорный блок 795–1000 м² под основную операцию + смежные помещения под сервисные функции: склад, офис, персонал — всё в одном контуре с отдельным входом.'},
+      {t:'Два направления на одном этаже', p:'Разделение этажа на два независимых блока с отдельными входами: основное направление и сезонное или тестовое — без взаимного влияния операционных процессов.'},
+    ],
+    checklist:[
+      'Мощность 50 кВт: достаточно ли под оборудование вашего формата, нужен ли расчёт.',
+      'Вентиляция и кондиционирование под нагрузку формата (потолки 4 м — запас под трассы).',
+      'Логистика входов: продукты, материалы, персонал, вывоз отходов.',
+      'Соответствие назначения помещений формату и необходимые согласования.',
+      'Сезонная модель персонала: кого и когда набирать в Анапе.',
+      'Срок и бюджет адаптации черновой отделки под ваш процесс.',
+      'Среда дома: жилые башни, тихие часы, соседство и правила эксплуатации.',
+    ]},
+  franchisee: {
+    label:'Франчайзи', icon:'🔗',
+    summary:'Франшиза проверяется по трём параметрам: требования бренда, локация с трафиком и площадь в коридоре сети. Этаж закрывает все три — с запасом под расширение.',
+    scenarios:[
+      {t:'Один формат на этаже', p:'Сетевой формат разворачивается в якорном блоке 795–1000 м² по брендбуку франчайзера: свободная планировка и потолки 4 м позволяют выдержать стандарт сети без компромиссов.'},
+      {t:'Флагман + спутник', p:'Якорная франшиза в крупном блоке + сопутствующая франшиза меньшего формата в смежном помещении: общая входная зона делит потоки в пользу обоих.'},
+      {t:'Пилот с ростом', p:'Старт с блока 521–795 м² под пилотный формат и опцион на соседние помещения: рост в той же локации без переезда и потери локального спроса.'},
+    ],
+    checklist:[
+      'Требования франчайзера к площади, витринам и входной группе.',
+      'Брендбук: вход, вывеска, фасад — что согласуется с домом и городом.',
+      'Мощность и вентиляция по стандарту сети.',
+      'Срок до открытия: черновая отделка → брендовый ремонт.',
+      'Модель сделки под кассовый разрыв запуска франшизы: аренда vs покупка.',
+      'Конкуренция сети в Анапе: свободна ли территория.',
+      'Курортный календарь загрузки под бизнес-план франчайзера.',
+    ]},
+  entrepreneur: {
+    label:'Предприниматель', icon:'🚀',
+    summary:'Для нового проекта этаж — возможность построить бизнес под локацию, а не подстраивать локацию под бизнес: центр Анапы сам подсказывает устойчивые форматы.',
+    scenarios:[
+      {t:'Формат, который ведёт локация', p:'Центр курортного города стабильно поддерживает три типа проектов: гостиничные, медицинские и деловые. В отчёте — как ваш профиль ложится на каждый из них и какой ближе к вашим ответам.'},
+      {t:'Начать с блока — вырасти до этажа', p:'Старт с 521–795 м² под ядро проекта и опцион на соседние помещения: риск старта ниже, а потенциал роста сохраняется в той же локации.'},
+      {t:'Партнёрская модель', p:'Крупный формат запускается с партнёрами: деление этажа на самостоятельные блоки позволяет каждому партнёру вести свою зону с отдельным входом.'},
+    ],
+    checklist:[
+      'Юнит-экономика формата при курортной сезонности — проверка на зимнем сценарии.',
+      'Формат сделки без перегрузки старта: аренда, покупка, иные форматы сотрудничества.',
+      'Требования формата к назначению помещения и необходимым согласованиям.',
+      'Кто делает адаптационный ремонт и за какой срок.',
+      'Поставщики и логистика в центре города.',
+      'Кадровая база Анапы под ваш формат.',
+      'План Б: сдача части площади до запуска полного проекта.',
+    ]},
+  consultant: {
+    label:'Консультант', icon:'🤝',
+    summary:'Для работы с клиентами: объект собственника — 2 135,6 м² единым этажом в центре Анапы, нишевое предложение для гостиничных, медицинских, офисных и торговых проектов.',
+    scenarios:[
+      {t:'Паспорт объекта одним экраном', p:'ЖК «Колоннада», г. Анапа, ул. Кирова / Ленина, 84/9. Второй этаж: 6 помещений, 2 135,6 м² (795,1 / 521,1 / 385,6 / 304,9 / 78,25 / 50,7). Свободная планировка, черновая отделка, отдельные входы, потолки 4 м, 50 кВт, центральные коммуникации. Собственник — АО «РИК Плюс». Рассматриваются приобретение и аренда; условия — по запросу.'},
+      {t:'Кому показывать этот объект', p:'Гостиничные операторы в поиске «этажа целиком»; медицинские операторы под крыльевую компоновку; инвесторы под мультиарендную модель; брокеры коммерческой недвижимости юга; франчайзи сетевых форматов 500–800 м².'},
+      {t:'Материалы для показа', p:'PDF-презентация, фотоматериалы и схема этажа — по запросу через контакты ниже. Осмотр — по предварительной договорённости. Информация носит информационный характер и не является офертой.'},
+    ],
+    checklist:[
+      'Документы собственника для показа клиентам — по запросу.',
+      'Формат взаимодействия с собственником: приобретение и аренда, условия индивидуальны.',
+      'Легенда объекта для клиентов: собственник продаёт напрямую, без посредника.',
+      'Доступ к показу: осмотр по предварительной договорённости.',
+      'Актуальность данных на дату показа — сверяйте цифры с сайтом объекта.',
+    ]},
+};
+
+const FORMATS = {
+  hotel: {
+    label:'Гостиница / апарт-формат',
+    blurb:'Этаж 2 135,6 м² с потолками 4 м и отдельными входами — база для гостиничного проекта 25–35 номеров с полноценным лобби. Формат «этаж целиком» в центре Анапы — редкое предложение.',
+    location:[
+      '250 м до набережной — гости приходят пешком с главного потока города.',
+      'Гостиничная среда центра: кафе, транспорт, маршруты — всё в пешей доступности для гостей.',
+      'Сезон ×2–3 к городскому трафику с мая по сентябрь.',
+      'Потолки 4 м — объём для лобби и мансардных решений в номерах.',
+    ],
+    zoning:[
+      ['795,1 м²','Ядро номерного фонда (12–18 номеров)'],
+      ['521,1 м²','Номера семейного / апарт-типа'],
+      ['385,6 м²','Ресепшн, лобби-зона, сервис'],
+      ['304,9 м²','Апартаменты длительного проживания'],
+      ['78,25 м²','Прачечная и хозяйственный блок'],
+      ['50,7 м²','Офис управляющего, дежурный блок'],
+    ]},
+  medical: {
+    label:'Медицина и здоровье',
+    blurb:'Потоки пациентов разводятся по крыльям, потолки 4 м несут вентиляцию под медицинские требования, а близость к набережной добавляет формат «курортной медицины» — для жителей и гостей.',
+    location:[
+      'Центр = жители + гости: смешанный поток вне зависимости от сезона.',
+      '250 м до набережной: формат «чек-ап у моря» для курортников.',
+      'Отдельные входы — независимые потоки пациентов.',
+      'Потолки 4 м — разводка вентиляции с разделением потоков.',
+    ],
+    zoning:[
+      ['795,1 м²','Лечебно-диагностическое крыло'],
+      ['521,1 м²','Процедурный блок'],
+      ['385,6 м²','Консультативный блок'],
+      ['304,9 м²','Wellness / восстановление'],
+      ['78,25 м²','Администрация и регистратура'],
+      ['50,7 м²','Входная группа, гардероб'],
+    ]},
+  office: {
+    label:'Офисы / бизнес-центр',
+    blurb:'Отдельные входы позволяют запустить 4–6 независимых офисных блоков или собрать представительский офис целиком — центр Анапы даёт стационарный деловой спрос.',
+    location:[
+      'Анапа — административный центр муниципалитета: стационарный деловой спрос.',
+      'Центральная локация экономит время клиентов и сотрудников.',
+      'Отдельные входы — отдельные юрлица в одном контуре.',
+      'Стабильный спрос вне сезона — баланс к курортной модели.',
+    ],
+    zoning:[
+      ['795,1 м²','Крупный офисный блок (якорный арендатор)'],
+      ['521,1 м²','Средний офисный блок'],
+      ['385,6 м²','Офисный блок / коворкинг'],
+      ['304,9 м²','Компактный офис / представительство'],
+      ['78,25 м²','Переговорные по предоплате'],
+      ['50,7 м²','Ресепшн колокейшна'],
+    ]},
+  retail: {
+    label:'Торговля, сервис, шоурум',
+    blurb:'Курортный центр даёт смешанный поток жителей и гостей; этаж делится на якорный зал, галерею секций и точки импульсных покупок у входов.',
+    location:[
+      'Центр Анапы — пешеходные потоки жителей и гостей.',
+      '250 м до набережной — трафик курортной прогулочной оси.',
+      'Сезон ×2–3: пик покупательской активности летом.',
+      'Малые помещения у входов — точки импульсной покупки.',
+    ],
+    zoning:[
+      ['795,1 м²','Якорный зал у основного входа'],
+      ['521,1 м²','Галерея секций: крупные форматы'],
+      ['385,6 м²','Галерея секций: средние форматы'],
+      ['304,9 м²','Сервис-зона: услуги, мастерская'],
+      ['78,25 м²','Кофе-поинт / витринный блок'],
+      ['50,7 м²','Витрина у входа, выдача заказов'],
+    ]},
+  education: {
+    label:'Образование / детский центр',
+    blurb:'Крылья по возрастам с раздельными входами, зона спортзала и общих программ в отдельном блоке; летом формат усиливается программами для детей отдыхающих.',
+    location:[
+      'Центр = пешая доступность для семей близких кварталов.',
+      'Курортный сезон: программы для детей отдыхающих.',
+      'Отдельные входы — раздельные возрастные потоки.',
+      'Среда центра: библиотеки, кружки, городская инфраструктура рядом.',
+    ],
+    zoning:[
+      ['795,1 м²','Старшее крыло: классы и лаборатории'],
+      ['521,1 м²','Младшее крыло: классы и игровые'],
+      ['385,6 м²','Общие зоны: библиотека, мастерские'],
+      ['304,9 м²','Спортзал / актовая зона'],
+      ['78,25 м²','Администрация'],
+      ['50,7 м²','Входная группа, гардероб'],
+    ]},
+  restaurant: {
+    label:'Ресторан / общественное пространство',
+    blurb:'Отдельный вход под кухонную логистику и потолки 4 м для зала — редкая база для гастропроекта в центре; посадка на прогулочную ось к набережной.',
+    location:[
+      '250 м до набережной — главный прогулочный маршрут города.',
+      'Центр: жители и гости круглый год, летом поток ×2–3.',
+      'Отдельный вход под кухонную логистику — редкость для центра.',
+      'Потолки 4 м — объём для зала и летних решений.',
+    ],
+    zoning:[
+      ['795,1 м²','Основной зал'],
+      ['521,1 м²','Кухня и логистика (отдельный вход)'],
+      ['385,6 м²','Банкетная / террасная зона'],
+      ['304,9 м²','Коворкинг-зал днём / вторая концепция'],
+      ['78,25 м²','Бар / винотека'],
+      ['50,7 м²','Входная группа, гардероб'],
+    ]},
+  unknown: {
+    label:'Формат в поиске',
+    blurb:'Вы ещё не выбрали формат — и это нормально на этом этапе. Ниже — три самых устойчивых формата для этой локации и то, как каждый работает на разных профилях.',
+    location:[
+      '250 м до набережной — пешая доступность главного потока города.',
+      'Центр Анапы: жители, деловая среда и гости курорта в одном месте.',
+      'Сезонный трафик усиливает гостиничные и торговые форматы.',
+      'Свободная планировка: от единого оператора до деления на блоки.',
+    ],
+    zoning:[
+      ['795,1 м²','Якорный блок (формат-магнит)'],
+      ['521,1 м²','Второй крупный блок / расширение якоря'],
+      ['385,6 м²','Самостоятельный средний блок'],
+      ['304,9 м²','Компактный блок под сервис или офис'],
+      ['78,25 м²','Точка потока: кофе, витрина, услуги'],
+      ['50,7 м²','Сервисное или входное назначение'],
+    ],
+    top3:[
+      {t:'Гостиница / апарт-формат', p:'Курортный спрос с сезоном ×2–3. Лучше всего работает для инвестора (якорная аренда, апарт-схема) и оператора гостиничного профиля.'},
+      {t:'Медицинский центр', p:'Устойчивый спрос круглый год, «курортная медицина» летом. Подходит оператору медицины и предпринимателю с партнёрской моделью.'},
+      {t:'Деловой центр', p:'Баланс вне сезона, стационарный деловой спрос Анапы. Подходит инвестору под мультиаренду и консультанту для работы с клиентами.'},
+    ]},
+};
+
+const CRITERIA_NOTES = {
+  c_location:'Локация подтверждается фактами: 250 м до набережной, центральная городская среда, гостиничное окружение.',
+  c_zone:'В отчёте — конкретная схема деления 2 135,6 м² по шести помещениям; детальные планировки предоставим по запросу.',
+  c_eng:'Ключевые параметры: 50 кВт выделенной мощности, потолки 4 м, все центральные коммуникации. Точный расчёт под ваш формат — на консультации.',
+  c_legal:'Форма собственности частная; правоустанавливающие документы предоставляются по запросу до сделки.',
+  c_deal:'Рассматриваются и приобретение, и аренда, и иные форматы сотрудничества — условия обсуждаются индивидуально.',
+  c_econ:'Расчётные параметры под ваш сценарий (загрузка, ставки, сезонность) готовим по запросу — рабочие допущения, без обещаний доходности.',
+};
+
+const RISKS = [
+  'Сценарии использования рассматриваются при соответствии требованиям, назначению и необходимым согласованиям — финальный формат фиксируется после проверки.',
+  'Помещения в черновой отделке: закладывайте срок и бюджет адаптационного ремонта под выбранный формат.',
+  'Мощность 50 кВт — базовая; энергоёмким форматам (кухня, клиника) нужен уточняющий расчёт.',
+  'Курортная сезонность: модели форматов проверяются на зимнем сценарии, а не только на пике лета.',
+  'Дом — жилые башни: для форматов с вечерней активностью уточняются тихие часы и правила дома.',
+  'Информация носит информационный характер и не является публичной офертой; условия обсуждаются индивидуально.',
+];
+
+const MATERIAL_ACTIONS = {
+  m_pdf:{t:'PDF-презентация объекта', p:'16 страниц: фотографии, схема этажа, ключевые параметры.', link:'Kolonnada-Anapa-prezentaciya.pdf', linkText:'Скачать PDF →'},
+  m_check:{t:'Чек-лист перед сделкой', p:'Включён в этот отчёт — раздел «Чек-лист» выше.'},
+  m_plans:{t:'Планировки и техпараметры', p:'Направим в течение дня по запросу на почту ниже.'},
+  m_visit:{t:'Осмотр объекта', p:'По предварительной договорённости: позвоните или напишите в WhatsApp.', link:'tel:+79141000538', linkText:'+7 914 100-05-38 →'},
+  m_consult:{t:'Консультация по проекту', p:'Короткая консультация по вашим ответам: контакты справа и ниже.'},
+};
+
+const CONTACTS = {
+  org:'Служба продаж АО «РИК Плюс»',
+  phone:'+7 914 100-05-38', phoneRaw:'+79141000538',
+  whatsapp:'https://wa.me/79141000538',
+  email:'ric@ricsakha.ru',
+};
+
+/* ============================================================
+   СОСТОЯНИЕ И ЛОГИКА
+   ============================================================ */
+const LS_KEY = 'kolonnada_quiz_v1';
+let state = { step:0, answers:{}, form:{name:'',phone:'',email:''}, submitted:false, heat:0 };
+const UTM = (()=>{ const u={}; new URLSearchParams(location.search).forEach((v,k)=>{ if(k.startsWith('utm_')) u[k]=v; }); return u; })();
+
+function saveState(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){} }
+function loadState(){ try{ const s = JSON.parse(localStorage.getItem(LS_KEY)); if(s && typeof s==='object') return s; }catch(e){} return null; }
+
+const $ = s => document.querySelector(s);
+const screens = ['intro','quiz','form','report'];
+function show(name){
+  screens.forEach(n => $('#screen-'+n).classList.toggle('active', n===name));
+  window.scrollTo({top:0, behavior:'instant'});
+}
+
+/* ---------- Скоринг теплоты (внутренний, в отчёт не попадает) ---------- */
+function calcHeat(){
+  let s = 0;
+  const t = state.answers.q5;
+  if(t==='t1') s+=3; else if(t==='t2') s+=2; else if(t==='t3') s+=1;
+  if(state.answers.q4 && state.answers.q4!=='b5') s+=2;
+  if(state.answers.q2 && state.answers.q2!=='unknown') s+=1;
+  if(['single','divide'].includes(state.answers.q3)) s+=1;
+  const m = state.answers.q8 || [];
+  if(m.includes('m_visit') || m.includes('m_consult')) s+=3;
+  return s;
+}
+function heatCategory(s){ return s>=5 ? 'горячий' : (s>=3 ? 'тёплый' : 'изучающий'); }
+
+/* ---------- Рендер вопросов ---------- */
+let curQ = 0;
+function renderQuestion(i){
+  curQ = i;
+  const q = QUESTIONS[i];
+  $('#quiz-step').textContent = 'Вопрос ' + (i+1) + ' из ' + QUESTIONS.length;
+  $('#progress-bar').style.width = ((i)/QUESTIONS.length*100) + '%';
+  $('#q-title').textContent = q.title;
+  $('#q-hint').textContent = q.hint || '';
+  const box = $('#options'); box.innerHTML = '';
+  const chosen = state.answers[q.id] || (q.multi ? [] : null);
+  q.options.forEach(o => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'opt' + (q.multi ? ' multi' : '');
+    btn.dataset.id = o.id;
+    btn.innerHTML =
+      '<span class="check"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2.5 6.8l2.6 2.6 5.4-5.6" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
+      '<span><b>' + o.label + '</b>' + (o.sub ? '<small>' + o.sub + '</small>' : '') + '</span>';
+    if(q.multi ? chosen.includes(o.id) : chosen===o.id) btn.classList.add('selected');
+    btn.addEventListener('click', () => onOption(q, o.id));
+    box.appendChild(btn);
+  });
+  // мульти-выбор: кнопка «Далее»
+  const next = $('#btn-next');
+  next.hidden = !q.multi;
+  $('#btn-back').hidden = (i===0);
+  updateMultiNote(q);
+  updateDim(q);
+}
+function onOption(q, id){
+  if(q.multi){
+    let arr = state.answers[q.id] || [];
+    if(arr.includes(id)) arr = arr.filter(x=>x!==id);
+    else { if(q.max && arr.length>=q.max) return; arr = arr.concat(id); }
+    state.answers[q.id] = arr;
+  } else {
+    state.answers[q.id] = id;
+    saveState();
+    setTimeout(()=>nextQ(), 240);
+  }
+  saveState();
+  // визуальное состояние
+  const box = $('#options');
+  box.querySelectorAll('.opt').forEach(b => {
+    const sel = q.multi ? (state.answers[q.id]||[]).includes(b.dataset.id) : state.answers[q.id]===b.dataset.id;
+    b.classList.toggle('selected', sel);
+  });
+  updateMultiNote(q);
+  updateDim(q);
+  
+}
+function updateDim(q){
+  if(!q.multi || !q.max) return;
+  const n = (state.answers[q.id]||[]).length;
+  $('#options').querySelectorAll('.opt').forEach(b => {
+    b.classList.toggle('dim', n>=q.max && !b.classList.contains('selected'));
+  });
+}
+function updateMultiNote(q){
+  const note = $('#multi-note');
+  if(!q.multi){ note.textContent=''; return; }
+  const n = (state.answers[q.id]||[]).length;
+  const maxTxt = q.max ? ' — максимум ' + q.max : '';
+  note.textContent = 'Выбрано: ' + n + maxTxt + '. Можно несколько.';
+  $('#btn-next').disabled = (q.min && n<q.min) ? true : false;
+}
+function nextQ(){
+  if(curQ < QUESTIONS.length-1){ renderQuestion(curQ+1); }
+  else {
+    state.heat = calcHeat();
+    goal('quiz_done');
+    renderFormChips();
+    show('form');
+  }
+}
+
+/* ---------- Форма ---------- */
+function renderFormChips(){
+  const a = state.answers;
+  const p = PROFILES[a.q1] ? PROFILES[a.q1].label : '';
+  const f = FORMATS[a.q2] ? FORMATS[a.q2].label : '';
+  const t = {t1:'решение — в ближайшие 3 месяца',t2:'решение — в течение 6 месяцев',t3:'решение — в течение года',t4:'изучаю рынок'}[a.q5] || '';
+  $('#form-chips').innerHTML =
+    '<span class="chip">Профиль: <b>' + p + '</b></span>' +
+    '<span class="chip">Формат: <b>' + f + '</b></span>' +
+    (t ? '<span class="chip">' + t + '</span>' : '');
+}
+function phoneDigits(v){ return (v||'').replace(/\D/g,''); }
+function applyPhoneMask(){
+  const inp = $('#f-phone');
+  let d = phoneDigits(inp.value);
+  if(d.startsWith('8')) d = '7' + d.slice(1);
+  if(!d.startsWith('7')) d = '7' + d;
+  d = d.slice(0,11);
+  let out = '+7';
+  if(d.length>1) out += ' (' + d.slice(1,4);
+  if(d.length>=5) out += ') ' + d.slice(4,7);
+  if(d.length>=8) out += '-' + d.slice(7,9);
+  if(d.length>=10) out += '-' + d.slice(9,11);
+  inp.value = out;
+}
+function validateForm(){
+  let ok = true;
+  const phone = $('#f-phone'), email = $('#f-email'), consent = $('#f-consent');
+  const e1 = phoneDigits(phone.value).length < 11;
+  phone.classList.toggle('err', e1); $('#err-phone').classList.toggle('show', e1);
+  if(e1) ok = false;
+  const e2 = !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim());
+  email.classList.toggle('err', e2); $('#err-email').classList.toggle('show', e2);
+  if(e2) ok = false;
+  const e3 = !consent.checked;
+  $('#consent-row').classList.toggle('err', e3);
+  if(e3) ok = false;
+  return ok;
+}
+
+/* ---------- Отчёт ---------- */
+const CHECK_SVG = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7.2" stroke="#9C6B30" stroke-width="1.2"/><path d="M5 8.3l2 2 4-4.2" stroke="#9C6B30" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+function renderReport(){
+  const a = state.answers;
+  const prof = PROFILES[a.q1];
+  const fmt = FORMATS[a.q2];
+  const crit = a.q6 || [];
+  const mats = a.q8 || [];
+  const fmtKnown = a.q2 !== 'unknown';
+
+  let html = '';
+
+  /* Шапка */
+  html += '<div class="report-hero">' +
+    '<div class="kicker">Персональный отчёт · ЖК «Колоннада» · Анапа</div>' +
+    '<h2>Ваш профиль: ' + prof.label + ' ' + prof.icon + '</h2>' +
+    '<p>' + prof.summary + '</p>' +
+    '<div class="chips">' +
+      '<span class="chip">Формат: <b>' + fmt.label + '</b></span>' +
+      '<span class="chip">Этаж: <b>2 135,6 м² · 6 помещений</b></span>' +
+      '<span class="chip">Локация: <b>центр Анапы · 250 м до набережной</b></span>' +
+    '</div></div>';
+
+  /* 1. Сценарии */
+  html += '<div class="section"><div class="sec-label"><span class="sec-num">1</span><h3>Персональные сценарии использования этажа</h3></div>';
+  prof.scenarios.forEach(s => { html += '<div class="card"><h4><span class="dot"></span>' + s.t + '</h4><p>' + s.p + '</p></div>'; });
+  if(fmtKnown){
+    html += '<div class="note-strip" style="margin-top:12px"><b>Ваш формат — ' + fmt.label + '.</b> ' + fmt.blurb + '</div>';
+  } else {
+    html += '<div style="margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px" id="top3-cards">';
+    (fmt.top3||[]).forEach(t => { html += '<div class="card"><h4><span class="dot"></span>' + t.t + '</h4><p>' + t.p + '</p></div>'; });
+    html += '</div>';
+  }
+  html += '</div>';
+
+  /* 2. Локация */
+  html += '<div class="section"><div class="sec-label"><span class="sec-num">2</span><h3>Почему локация работает для вашего формата</h3></div><div class="loc-grid">';
+  fmt.location.forEach(l => { html += '<div class="loc-item">' + CHECK_SVG + '<span>' + l + '</span></div>'; });
+  html += '</div></div>';
+
+  /* 3. Зонирование */
+  html += '<div class="section"><div class="sec-label"><span class="sec-num">3</span><h3>Как зонировать 2 135,6 м² под ваш проект</h3></div>';
+  html += '<p style="font-size:14px;color:var(--ink-soft);margin-bottom:14px">Ориентировочная схема деления по шести помещениям этажа — стартовая гипотеза для обсуждения, не проектное решение.</p>';
+  html += '<table class="zoning"><thead><tr><th>Помещение</th><th>Назначение в вашем сценарии</th></tr></thead><tbody>';
+  fmt.zoning.forEach(r => { html += '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; });
+  html += '</tbody></table>';
+  html += '<div class="plan-note"><img src="media/2_floor.jpg" alt="План 2-го этажа"><p><b>План 2-го этажа.</b> Детальные планировки и схемы направим по запросу — через контакты в конце отчёта.</p></div>';
+  html += '</div>';
+
+  /* 4. Акценты по критериям */
+  if(crit.length){
+    html += '<div class="section"><div class="sec-label"><span class="sec-num">4</span><h3>Акценты по вашим приоритетам</h3></div>';
+    crit.forEach(c => { if(CRITERIA_NOTES[c]) html += '<div class="risk">' + CHECK_SVG + '<span>' + CRITERIA_NOTES[c] + '</span></div>'; });
+    html += '</div>';
+  }
+
+  /* 5. Чек-лист */
+  html += '<div class="section"><div class="sec-label"><span class="sec-num">5</span><h3>Чек-лист: вопросы перед покупкой или арендой</h3></div><div class="check-list">';
+  prof.checklist.forEach((c,i) => { html += '<div class="check-item"><span class="n">' + (i+1) + '</span><span>' + c + '</span></div>'; });
+  html += '</div></div>';
+
+  /* 6. Риски */
+  html += '<div class="section"><div class="sec-label"><span class="sec-num">6</span><h3>Что проверить и учесть</h3></div>';
+  RISKS.forEach(r => { html += '<div class="risk"><span>' + r + '</span></div>'; });
+  html += '</div>';
+
+  /* 7. Следующий шаг */
+  html += '<div class="section"><div class="sec-label"><span class="sec-num">7</span><h3>Следующий шаг — по вашим выборам</h3></div><div class="next-grid">';
+  mats.forEach(m => {
+    const act = MATERIAL_ACTIONS[m]; if(!act) return;
+    html += '<div class="next-item"><b>' + act.t + '</b><p>' + act.p + '</p>' +
+      (act.link ? '<a href="' + act.link + '" target="_blank" rel="noopener" onclick="goal(\'download\')">' + act.linkText + '</a>' : '') +
+      '</div>';
+  });
+  html += '</div></div>';
+
+  /* Контакты */
+  html += '<div class="contact-panel"><div>' +
+    '<h3>Обсудить ваш сценарий</h3>' +
+    '<p>' + CONTACTS.org + '. Осмотр — по предварительной договорённости. Планировки, документы и условия — по запросу. Мы не рассылаем спам и не передаём данные третьим лицам.</p>' +
+    '</div><div class="contact-list">' +
+    '<a href="tel:' + CONTACTS.phoneRaw + '" onclick="goal(\'phone\')"><svg width="17" height="17" viewBox="0 0 17 17" fill="none"><path d="M3.2 1.8h3l1.2 3.4-1.8 1.3a10 10 0 0 0 4.9 4.9l1.3-1.8 3.4 1.2v3a1.6 1.6 0 0 1-1.8 1.6A13.4 13.4 0 0 1 1.6 3.6a1.6 1.6 0 0 1 1.6-1.8z" stroke="#E4C38A" stroke-width="1.3" fill="none" stroke-linejoin="round"/></svg><span>' + CONTACTS.phone + '<small>Телефон</small></span></a>' +
+    '<a href="' + CONTACTS.whatsapp + '" target="_blank" rel="noopener" onclick="goal(\'whatsapp\')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.9-1.2A9.5 9.5 0 1 0 12 2.5z" stroke="#E4C38A" stroke-width="1.3" fill="none"/><path d="M9 8.2c.3-.7.6-.7 1-.7h.7c.2 0 .5 0 .7.6l.9 2.1c.1.3 0 .5-.1.7l-.5.6c-.1.2-.3.4-.1.7a7.4 7.4 0 0 0 3.3 2.8c.3.1.5.1.7-.1l.8-.9c.2-.2.4-.2.6-.1l2 1c.3.1.4.3.4.5a2.1 2.1 0 0 1-1.5 1.9c-.6.2-1.3.3-3.5-.6a9.6 9.6 0 0 1-4.5-4.4c-.6-1.1-.9-2.1-.9-3 0-1 .4-1.6.5-1.8z" fill="#E4C38A"/></svg><span>WhatsApp<small>Быстрый ответ</small></span></a>' +
+    '<a href="mailto:' + CONTACTS.email + '" onclick="goal(\'email\')"><svg width="17" height="17" viewBox="0 0 17 17" fill="none"><rect x="1.8" y="3.4" width="13.4" height="10.2" rx="1.6" stroke="#E4C38A" stroke-width="1.3" fill="none"/><path d="M2.5 4.5l6 4.6 6-4.6" stroke="#E4C38A" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>' + CONTACTS.email + '<small>E-mail</small></span></a>' +
+    '</div></div>';
+
+  /* Действия */
+  html += '<div class="report-actions no-print">' +
+    '<button class="btn btn-primary" id="btn-pdf">Скачать отчёт в PDF</button>' +
+    '<button class="btn btn-ghost btn-sm" id="btn-retake">Пройти заново</button>' +
+    '<span class="tip">В диалоге печати выберите «Сохранить как PDF» — отчёт сверстан под A4.</span>' +
+    '</div>';
+
+  /* Дисклеймер */
+  html += '<div class="disclaimer">ЖК «Колоннада», г. Анапа, ул. Кирова / Ленина, 84/9 · собственник помещений — АО «РИК Плюс». Информация носит информационный характер, не является публичной офертой и предложением гарантированной доходности. Сценарии использования рассматриваются при соответствии требованиям, назначению и необходимым согласованиям. Условия сделки обсуждаются индивидуально. ' + new Date().toLocaleDateString('ru-RU') + '.</div>';
+
+  $('#report-root').innerHTML = html;
+  $('#btn-pdf').addEventListener('click', () => {
+    document.title = 'Отчёт квиза — ' + prof.label + ' — ЖК Колоннада';
+    goal('download');
+    window.print();
+  });
+  $('#btn-retake').addEventListener('click', () => {
+    state = { step:0, answers:{}, form:state.form, submitted:false, heat:0 };
+    saveState();
+    renderQuestion(0);
+    show('quiz');
+  });
+}
+
+/* ---------- Отправка лида ---------- */
+async function sendLead(){
+  const payload = {
+    name: state.form.name || '',
+    phone: state.form.phone || '',
+    email: state.form.email || '',
+    profile: state.answers.q1 || '',
+    format: state.answers.q2 || '',
+    model: state.answers.q3 || '',
+    budget: state.answers.q4 || '',
+    timeline: state.answers.q5 || '',
+    criteria: (state.answers.q6||[]).join('|'),
+    dream: state.answers.q7 || '',
+    materials: (state.answers.q8||[]).join('|'),
+    heat_score: state.heat,
+    heat_category: heatCategory(state.heat),
+    utm: UTM,
+    page: location.href,
+    answers: state.answers,
+    submittedAt: new Date().toISOString(),
+  };
+  try{
+    const ctrl = new AbortController();
+    const t = setTimeout(()=>ctrl.abort(), 4000);
+    const res = await fetch('api/lead.php', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify(payload),
+      signal: ctrl.signal,
+    });
+    clearTimeout(t);
+    if(!res.ok) throw new Error('bad status ' + res.status);
+    return true;
+  }catch(e){
+    console.warn('[квиз] Лид не отправлен на сервер (нет бэкенда?) — сохранён локально в браузере.', e);
+    try{ const arr = JSON.parse(localStorage.getItem('kolonnada_leads_backup')||'[]'); arr.push(payload); localStorage.setItem('kolonnada_leads_backup', JSON.stringify(arr)); }catch(_){}
+    return false;
+  }
+}
+
+/* ---------- Инициализация и обработчики ---------- */
+document.addEventListener('DOMContentLoaded', () => {
+  /* Обработчики навешиваем всегда — до раннего возврата при восстановлении отчёта,
+     иначе после перезагрузки страницы кнопки квиза остаются без слушателей. */
+  $('#btn-start').addEventListener('click', () => {
+    goal('quiz_start');
+    // возобновляем с первого неотвеченного вопроса (незавершённый квиз сохранён в localStorage)
+    let startAt = QUESTIONS.findIndex(q => !state.answers[q.id]);
+    if(startAt < 0) startAt = QUESTIONS.length - 1;
+    renderQuestion(startAt);
+    show('quiz');
+  });
+
+  $('#btn-back').addEventListener('click', () => { if(curQ>0) renderQuestion(curQ-1); });
+
+  $('#btn-next').addEventListener('click', () => nextQ());
+
+  $('#f-phone').addEventListener('input', applyPhoneMask);
+
+  $('#lead-form').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    if(!validateForm()) return;
+    state.form = { name:$('#f-name').value.trim(), phone:$('#f-phone').value.trim(), email:$('#f-email').value.trim() };
+    state.submitted = true;
+    state.heat = calcHeat();
+    saveState();
+    const btn = $('#btn-submit');
+    btn.disabled = true; btn.textContent = 'Формируем отчёт…';
+    await sendLead();
+    goal('quiz_lead');
+    renderReport();
+    show('report');
+    btn.disabled = false; btn.innerHTML = 'Получить персональный отчёт <span class="arr">→</span>';
+  });
+
+  const saved = loadState();
+  if(saved && saved.submitted && saved.answers && saved.answers.q1){
+    state = Object.assign(state, saved);
+    renderReport();
+    show('report');
+    return;
+  }
+  if(saved){ state = Object.assign(state, saved); }
+});
+</script>
+</body>
+</html>

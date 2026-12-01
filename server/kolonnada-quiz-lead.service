@@ -1,0 +1,16 @@
+[Unit]
+Description=Kolonnada quiz lead collector (127.0.0.1:8791, nginx proxy)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+ExecStart=/usr/bin/python3 /opt/kolonnada-quiz/lead_api.py
+Restart=on-failure
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
