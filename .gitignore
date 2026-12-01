@@ -14,3 +14,7 @@ __pycache__/
 .~lock*
 .DS_Store
 Thumbs.db
+
+# Loskcar: заявки — персональные данные, не публиковать
+loskcar/data/leads.csv
+loskcar/README-заявки.md

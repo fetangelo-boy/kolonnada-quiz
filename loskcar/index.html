@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loskcar — детейлинг в Москве у метро Мичуринский проспект</title>
+  <meta name="description" content="Детейлинг-студия Loskcar: химчистка салона, полировка кузова и фар, защитные составы, плёнки, тонировка, шумоизоляция. Москва, ул. Лобачевского, 110, корп. 1. Запись — через форму на сайте.">
+  <meta name="theme-color" content="#1A2029">
+  <meta property="og:title" content="Loskcar — детейлинг в Москве">
+  <meta property="og:description" content="Химчистка, полировка, плёнки и защита кузова. Работаем ежедневно 10:00–20:00 по записи.">
+  <meta property="og:image" content="assets/img/hero-loskcar.webp">
+  <link rel="icon" href="assets/img/logo.webp">
+  <link rel="preload" href="assets/fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/hosting.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="header" id="top">
+  <div class="wrap header__row">
+    <a class="brand" href="#top" aria-label="Loskcar — на главную">
+      <img src="assets/img/logo.webp" alt="" width="40" height="41">
+      <span>Loskcar</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Разделы сайта">
+      <a href="#services">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#gallery">Работы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <!-- Телефон убран намеренно: все заявки идут через форму. Как вернуть — docs/how-to-return-phone.md -->
+      <a class="btn btn--primary btn--header" href="#booking">Записаться</a>
+      <a class="icon-btn" href="https://t.me/loskcarch" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 4.3 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM9.6 14.2l8.6-7.6c.4-.3 0 .4 0 .4l-7.2 6.6-.3 3.2-1.1-2.6Z"/></svg>
+      </a>
+      <a class="icon-btn" href="https://vk.ru/loskcar" target="_blank" rel="noopener" aria-label="Сообщество VK">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 17.5C6.9 17.5 3.5 13.4 3.4 6.6h3c.1 5 2.3 7.1 4 7.5V6.6h2.8v4.3c1.7-.2 3.5-2.1 4.1-4.3h2.8c-.5 2.6-2.4 4.5-3.8 5.3 1.4.6 3.6 2.4 4.4 5.6h-3.1c-.6-2.1-2.3-3.7-4.4-3.9v3.9h-.4Z"/></svg>
+      </a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ПЕРВЫЙ ЭКРАН -->
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <!-- Световой потолок из шестиугольников — как в боксе студии. Рисуется в js/main.js -->
+    <svg class="hero__hex" id="hex-base" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke-linejoin="round"></g></svg>
+    <svg class="hero__hex hero__hex--glow" id="hex-glow" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="none" stroke-linejoin="round"></path></svg>
+    <div class="wrap hero__grid">
+      <div class="hero__content">
+        <p class="hero__place">Детейлинг-студия в Москве, у метро Мичуринский проспект</p>
+        <h1 id="hero-title">Вернём автомобилю вид как из салона</h1>
+        <p class="hero__lead">Профессиональный уход за автомобилем: химчистка салона, полировка кузова, защитные покрытия и плёнки. Мы вернём Вашему автомобилю чистоту, блеск - вид, который снова радует и вдохновляет!</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#booking" data-service="">Записаться на услугу</a>
+          <button class="btn btn--ghost" type="button" data-open-assistant>Спросить помощника</button>
+        </div>
+      </div>
+      <figure class="hero__photo" id="hero-photo">
+        <img src="assets/img/hero-loskcar.webp" alt="Чёрный глянцевый седан в студии детейлинга Loskcar" width="1436" height="1096" fetchpriority="high">
+      </figure>
+    </div>
+    <ul class="wrap facts" aria-label="Коротко о студии">
+      <li><strong>Ежедневно 10:00–20:00</strong><span>по предварительной записи</span></li>
+      <li><strong>м. Мичуринский проспект</strong><span>ул. Лобачевского, 110, корп. 1</span></li>
+      <li><strong>Охраняемая парковка</strong><span>можно с собакой</span></li>
+      <li><strong>Гарантия на работы</strong><span>и рекомендации по уходу</span></li>
+    </ul>
+  </section>
+
+  <!-- БОЛИ И РЕШЕНИЯ -->
+  <section class="section section--light" aria-labelledby="pain-title">
+    <div class="wrap">
+      <h2 id="pain-title" class="h2">С чем к нам приезжают</h2>
+      <div class="pairs">
+        <article class="pair tilt" data-tilt="4">
+          <p class="pair__pain">Салон потерял свежесть: пятна, запахи, загрязнения на сиденьях и потолке.</p>
+          <p class="pair__fix"><strong>Химчистка салона и потолка</strong> возвращает салону чистоту и свежесть. Для запаха — озонирование.</p>
+        </article>
+        <article class="pair tilt" data-tilt="4">
+          <p class="pair__pain">Кузов выглядит уставшим: царапины, потёртости, мутные фары.</p>
+          <p class="pair__fix"><strong>Полировка кузова и фар</strong> убирает следы эксплуатации, а <strong>защитные составы и плёнки</strong> помогают сохранить результат.</p>
+        </article>
+        <article class="pair tilt" data-tilt="4">
+          <p class="pair__pain">Машину пора продавать, но её вид не позволяет просить желаемую цену.</p>
+          <p class="pair__fix"><strong>Предпродажная подготовка</strong> приводит автомобиль в привлекательный товарный вид.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title" class="h2">Услуги</h2>
+      <p class="section__lead">Фото на карточках — работы студии из отзывов клиентов на Яндекс Картах.</p>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/img/work-smart-film.webp" alt="Smart, полностью оклеенный плёнкой, в студии Loskcar" width="639" height="480" loading="lazy">
+          <div class="card__body">
+            <h3>Защитная плёнка на кузов</h3>
+            <p>Оклейка премиальной полиуретановой плёнкой — целиком или отдельные элементы.</p>
+            <div class="card__foot"><span class="price">5 000 ₽</span><a class="btn btn--small" href="#booking" data-service="Оклейка защитной плёнкой">Записаться</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/img/work-polishing.webp" alt="Мастер полирует дверь автомобиля" width="488" height="650" loading="lazy">
+          <div class="card__body">
+            <h3>Полировка кузова и фар</h3>
+            <p>Поэтапная очистка кузова от загрязнений и полировка. Фары — полировка или защита плёнкой.</p>
+            <div class="card__foot"><span class="price">Кузов — 15 000 ₽</span><a class="btn btn--small" href="#booking" data-service="Полировка кузова и фар">Записаться</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/img/work-tint-install.webp" alt="Мастер наклеивает тонировочную плёнку на боковое стекло" width="547" height="477" loading="lazy">
+          <div class="card__body">
+            <h3>Тонировка стёкол</h3>
+            <p>Тонировочная и атермальная плёнка.</p>
+            <div class="card__foot"><span class="price">9 000 ₽</span><a class="btn btn--small" href="#booking" data-service="Тонировка стёкол">Записаться</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/img/work-mini-wrap.webp" alt="Mini Cooper в боксе Loskcar во время оклейки" width="488" height="648" loading="lazy">
+          <div class="card__body">
+            <h3>Оклейка и антихром</h3>
+            <p>Декоративная оклейка элементов, антихром, установка шильдиков.</p>
+            <div class="card__foot"><span class="price price--ask">Цена по запросу</span><a class="btn btn--small" href="#booking" data-service="Антихром">Записаться</a></div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="h3">Также делаем</h3>
+      <ul class="chips" id="more-services">
+        <li><a href="#booking" data-service="Химчистка салона">Химчистка салона</a></li>
+        <li><a href="#booking" data-service="Химчистка потолка">Химчистка потолка</a></li>
+        <li><a href="#booking" data-service="Нанесение защитных составов">Нанесение защитных составов</a></li>
+        <li><a href="#booking" data-service="Ремонт царапин">Ремонт царапин</a></li>
+        <li><a href="#booking" data-service="Полировка стекла">Полировка стекла</a></li>
+        <li><a href="#booking" data-service="Ремонт кожи">Ремонт кожи</a></li>
+        <li><a href="#booking" data-service="Перешив/ремонт руля">Перешив и ремонт руля</a></li>
+        <li><a href="#booking" data-service="Обслуживание дисков">Обслуживание дисков</a></li>
+        <li><a href="#booking" data-service="Шумоизоляция арок">Шумоизоляция арок</a></li>
+        <li><a href="#booking" data-service="Шумоизоляция автомобиля">Шумоизоляция автомобиля</a></li>
+        <li><a href="#booking" data-service="Антигравийная плёнка">Антигравийная плёнка</a></li>
+        <li><a href="#booking" data-service="Удаление вмятин без покраски">Удаление вмятин без покраски</a></li>
+        <li><a href="#booking" data-service="Предпродажная подготовка">Предпродажная подготовка</a></li>
+        <li><a href="#booking" data-service="Озонирование">Озонирование</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ПРАЙС -->
+  <section class="section section--light" id="prices" aria-labelledby="prices-title">
+    <div class="wrap">
+      <h2 id="prices-title" class="h2">Цены</h2>
+      <p class="section__lead">Базовые цены по данным карточки студии на Яндекс Картах. Итоговая стоимость зависит от класса и состояния автомобиля — назовём её после осмотра или по фото.</p>
+      <!-- TODO: уточнить у заказчика цены по классам авто; таблица собирается из js/main.js (PRICES) -->
+      <div class="price-table" role="table" aria-label="Прайс-лист">
+        <div class="price-row price-row--head" role="row">
+          <span role="columnheader">Услуга</span><span role="columnheader">Что входит</span><span role="columnheader">Цена</span>
+        </div>
+        <div id="price-rows"></div>
+      </div>
+      <div class="price-note">
+        <p>Цен по классам автомобилей пока нет. Укажите класс в заявке — пришлём расчёт для вашей машины.</p>
+        <a class="btn btn--primary" href="#booking">Узнать цену для моего авто</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОЧЕМУ -->
+  <section class="section why" aria-labelledby="why-title">
+    <div class="wrap why__grid">
+      <div class="why__media">
+        <img src="assets/img/studio-hall-1.webp" alt="Бокс студии Loskcar: стенд с профессиональной химией и инструментами" width="716" height="537" loading="lazy">
+      </div>
+      <div>
+        <h2 id="why-title" class="h2">Почему Loskcar</h2>
+        <ul class="why__list">
+          <li><strong>Опыт и внимание к деталям</strong>Работаем профессиональной химией и инструментами. Клиенты отмечают щепетильный подход к автомобилю и большой опыт мастеров.</li>
+          <li><strong>Только то, что нужно вашей машине</strong>Подскажем, какие услуги действительно нужны, и подберём вариант под вашу задачу — без навязывания лишнего.</li>
+          <li><strong>Быстро и в удобное время</strong>Согласуем визит под ваш график и выполняем работы оперативно, как договорились.</li>
+          <li><strong>Гарантия и рекомендации по уходу</strong>На работы действует гарантия. После визита расскажем, как ухаживать за автомобилем, чтобы результат сохранился.<!-- TODO: уточнить у заказчика условия и сроки гарантии --></li>
+          <li><strong>Работаем с юридическими лицами</strong>Возможны разные способы оплаты.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ГАЛЕРЕЯ -->
+  <section class="section section--light" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <h2 id="gallery-title" class="h2">Работы и студия</h2>
+      <div class="gallery">
+        <button type="button" class="gallery__item gallery__item--wide" data-full="assets/img/work-smart-film.webp"><img src="assets/img/work-smart-film.webp" alt="Smart в плёнке после работы" loading="lazy" width="639" height="480"></button>
+        <button type="button" class="gallery__item gallery__item--tall" data-full="assets/img/work-mini-rear.webp"><img src="assets/img/work-mini-rear.webp" alt="Mini Cooper в боксе после оклейки" loading="lazy" width="488" height="650"></button>
+        <button type="button" class="gallery__item" data-full="assets/img/work-tint-film.webp"><img src="assets/img/work-tint-film.webp" alt="Боковое стекло во время тонировки" loading="lazy" width="545" height="477"></button>
+        <button type="button" class="gallery__item gallery__item--wide" data-full="assets/img/studio-hall-2.webp"><img src="assets/img/studio-hall-2.webp" alt="Общий вид бокса Loskcar" loading="lazy" width="716" height="542"></button>
+        <button type="button" class="gallery__item gallery__item--tall" data-full="assets/img/work-polishing.webp"><img src="assets/img/work-polishing.webp" alt="Полировка двери автомобиля" loading="lazy" width="488" height="650"></button>
+        <button type="button" class="gallery__item gallery__item--wide" data-full="assets/img/work-tint-install.webp"><img src="assets/img/work-tint-install.webp" alt="Мастер тонирует стекло внедорожника" loading="lazy" width="547" height="477"></button>
+        <button type="button" class="gallery__item" data-full="assets/img/work-mini-wrap.webp"><img src="assets/img/work-mini-wrap.webp" alt="Mini Cooper в работе" loading="lazy" width="488" height="648"></button>
+      </div>
+    </div>
+    <dialog class="lightbox" id="lightbox" aria-label="Просмотр фото">
+      <button class="lightbox__nav lightbox__nav--prev" id="lb-prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 4.6 8 12l7.4 7.4 1.6-1.6L11.2 12 17 6.2l-1.6-1.6Z"/></svg></button>
+      <figure class="lightbox__fig">
+        <img alt="">
+        <figcaption id="lb-count" aria-live="polite"></figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" id="lb-next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.6 4.6-1.6 1.6L12.8 12 7 17.8l1.6 1.6L16 12 8.6 4.6Z"/></svg></button>
+      <button class="lightbox__close" type="button" aria-label="Закрыть">×</button>
+    </dialog>
+  </section>
+  <!-- ОТЗЫВЫ -->
+  <section class="section" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <h2 id="reviews-title" class="h2">Отзывы клиентов</h2>
+      <p class="section__lead">Так о нас пишут на Яндекс Картах.</p>
+      <!-- TODO: проверить отзывы у заказчика. Источник: brief/extracted-reviews.md -->
+      <div class="reviews">
+        <figure class="review tilt" data-tilt="3">
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Полностью клеили пленкой смарт. Главная особенность заключалась в том, что вся передняя часть была собрана после ДТП другим сервисом на неоригинальных запасных частях, с которыми никакая пленка не хотела дружить, но ребята заморочились, каким то волшебным образом подготовили поверхность и все получилось. Результатом доволен, рекомендую</blockquote>
+          <figcaption><strong>Якунин Вадим, Балашиха</strong><span>24 сентября, плёнка на кузов</span></figcaption>
+        </figure>
+        <figure class="review tilt" data-tilt="3">
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Делали у ребят атермальную плёнку и фары затягивали пленкой, полировали царапину - ребята работают быстро, материалы качественные, есть гарантия, цены не кусаются. Подбирают удобное для вас время, вежливые, всегда подскажут и помогут подобрать нужный вариант для вашей машины без навязывание лишних и дорогих услуг. Вернемся к ним еще делать тонировку)</blockquote>
+          <figcaption><strong>Татьяна Г.</strong><span>18 августа, плёнка, фары, полировка</span></figcaption>
+        </figure>
+        <figure class="review tilt" data-tilt="3">
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Делал у ребят полировку, установку шильдиков, всё сделали на высшем уровне, щепетильный подход к авто, профессиональная химия и инструменты, большой опыт работы, советую всем данный детейлинг!</blockquote>
+          <figcaption><strong>Ярослав С.</strong><span>14 августа, полировка</span></figcaption>
+        </figure>
+        <figure class="review tilt" data-tilt="3">
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Отличный детейлинг и отличная оклейка, сделали все очень оперативно и качественно, так как я и просил, персонал отзывчивый и приветливый. Спасибо</blockquote>
+          <figcaption><strong>Стас К.</strong><span>28 сентября, оклейка</span></figcaption>
+        </figure>
+        <figure class="review tilt" data-tilt="3">
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Прекрасное место и отличная работа. Делала химчистку салона, даже не ожидала такого результата. Машина стала как новая) Очень довольна, место рекомендую на все 100%</blockquote>
+          <figcaption><strong>Nika196531</strong><span>16 августа, химчистка салона</span></figcaption>
+        </figure>
+        <figure class="review tilt" data-tilt="3">
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Спасибо за спа-процедуры для моего автомобиля. Специалисты, которые работают в этой студии - фанаты своего дела. Грамотные, приятные в сотрудничестве люди. Рекомендую.</blockquote>
+          <figcaption><strong>Калинина Ольга</strong><span>18 августа</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- УДОБСТВА + FAQ -->
+  <section class="section section--light" aria-labelledby="comfort-title">
+    <div class="wrap comfort">
+      <div>
+        <h2 id="comfort-title" class="h2">Пока машина в работе</h2>
+        <ul class="amenities">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V3h7a5 5 0 0 1 0 10H9v8H6Zm3-11h4a2 2 0 0 0 0-4H9v4Z"/></svg>Охраняемая парковка</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM2 9a15 15 0 0 1 20 0l-2 2a12 12 0 0 0-16 0L2 9Zm4 4a9 9 0 0 1 12 0l-2 2a6 6 0 0 0-8 0l-2-2Z"/></svg>Wi-Fi</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm14 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6ZM5 16a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm14 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM11 7h3l1.5 3H19v2h-4.7L13 9.6 10.4 13l1.6 2v3h-2v-2.3L7.6 13 11 7Z"/></svg>Велопарковка</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4-2a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm6 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4 2a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm-7 1c3 0 6 4.5 6 7.5 0 1.5-1 2.5-2.5 2.5-1.2 0-2.2-.8-3.5-.8s-2.3.8-3.5.8C7 20 6 19 6 17.5 6 14.5 9 10 12 10Z"/></svg>Можно с собакой</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="h2">Частые вопросы</h2>
+        <div class="faq">
+          <details><summary>Нужна ли предварительная запись?</summary><p>Да, студия работает только по записи. Оставьте заявку в форме на сайте — мы свяжемся с вами, уточним состав работ и согласуем удобное время.</p></details>
+          <details><summary>Где находится студия?</summary><p>Москва, ул. Лобачевского, 110, корп. 1. Рядом метро Мичуринский проспект и Аминьевская.</p></details>
+          <details><summary>Можно ли оставить автомобиль на парковке?</summary><p>Да, у студии есть охраняемая парковка.</p></details>
+          <details><summary>Можно ли приехать с собакой?</summary><p>Да.</p></details>
+          <details><summary>Как узнать точную стоимость?</summary><p>Оставьте заявку в форме и укажите марку, модель и класс автомобиля — рассчитаем стоимость для вашей машины. Предварительно можно спросить помощника на сайте.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ + КАРТА -->
+  <section class="section" id="contacts" aria-labelledby="contacts-title">
+    <div class="wrap contacts">
+      <div class="contacts__info">
+        <h2 id="contacts-title" class="h2">Как нас найти</h2>
+        <dl class="contacts__list">
+          <div><dt>Адрес</dt><dd>Москва, ул. Лобачевского, 110, корп. 1</dd></div>
+          <div><dt>Метро</dt><dd>Мичуринский проспект, Аминьевская</dd></div>
+          <div><dt>Режим работы</dt><dd>Ежедневно, 10:00–20:00, по записи</dd></div>
+        </dl>
+        <div class="social">
+          <a class="btn btn--tg" href="https://t.me/loskcarch" target="_blank" rel="noopener">Telegram</a>
+          <a class="btn btn--vk" href="https://vk.ru/loskcar" target="_blank" rel="noopener">VK</a>
+        </div>
+        <figure class="route">
+          <img src="assets/img/route-entrance.webp" alt="Улица у студии: съезд с дороги и въезд на территорию отмечены подписями" width="914" height="684" loading="lazy">
+          <figcaption>Съезд с дороги и въезд на территорию.</figcaption>
+        </figure>
+      </div>
+      <div class="map" id="map" data-src="https://yandex.ru/map-widget/v1/?mode=search&amp;text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%BE%D0%B1%D0%B0%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20110%D0%BA1&amp;z=16">
+        <!-- TODO: заменить на точную ссылку/координаты организации из Яндекс Карт (виджет «Карта организации») -->
+        <a class="map__fallback" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%BE%D0%B1%D0%B0%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20110%D0%BA1" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФОРМА -->
+  <section class="section booking" id="booking" aria-labelledby="booking-title">
+    <div class="wrap booking__grid">
+      <div class="booking__intro">
+        <h2 id="booking-title" class="booking__title">Запишись и наслаждайся блестящим результатом!</h2>
+        <p class="booking__sub">Оставьте заявку — согласуем удобное время и состав работ.</p>
+        <ol class="steps">
+          <li>Заполните форму: услуга, автомобиль, телефон.</li>
+          <li>Мы свяжемся с вами, уточним детали и назовём стоимость для вашей машины.</li>
+          <li>Согласуем время — и ждём вас в студии.</li>
+        </ol>
+        <p class="booking__alt">Удобнее в мессенджере?</p>
+        <div class="social">
+          <a class="btn btn--tg" href="https://t.me/loskcarch" target="_blank" rel="noopener">Написать в Telegram</a>
+          <a class="btn btn--vk" href="https://vk.ru/loskcar" target="_blank" rel="noopener">Написать в VK</a>
+        </div>
+      </div>
+
+      <form class="form" id="lead-form" name="loskcar-lead" method="POST" data-netlify="true" netlify-honeypot="website" novalidate>
+        <input type="hidden" name="form-name" value="loskcar-lead">
+        <div class="field">
+          <label for="f-name">Имя</label>
+          <input id="f-name" name="name" autocomplete="given-name" required maxlength="60">
+          <p class="field__err" id="e-name"></p>
+        </div>
+        <div class="field">
+          <label for="f-phone">Телефон</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          <p class="field__err" id="e-phone"></p>
+        </div>
+        <div class="field">
+          <label for="f-service">Услуга</label>
+          <select id="f-service" name="service" required><option value="">Выберите услугу</option></select>
+          <p class="field__err" id="e-service"></p>
+        </div>
+        <div class="field">
+          <label for="f-car">Марка и модель автомобиля</label>
+          <input id="f-car" name="car" placeholder="Например, Toyota Camry" required maxlength="80">
+          <p class="field__err" id="e-car"></p>
+        </div>
+        <div class="field">
+          <label for="f-class">Класс автомобиля</label>
+          <!-- TODO: согласовать с заказчиком названия классов -->
+          <select id="f-class" name="carClass" required>
+            <option value="">Выберите класс</option>
+            <option>Малый (A–B)</option>
+            <option>Средний (C–D)</option>
+            <option>Бизнес (E)</option>
+            <option>Кроссовер / внедорожник</option>
+            <option>Минивэн / микроавтобус</option>
+            <option>Не знаю — подскажите</option>
+          </select>
+          <p class="field__err" id="e-class"></p>
+        </div>
+        <div class="field field--full">
+          <label for="f-comment">Комментарий или желаемая дата <span class="opt">необязательно</span></label>
+          <textarea id="f-comment" name="comment" rows="3" maxlength="500"></textarea>
+        </div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="consent field--full">
+          <input type="checkbox" id="f-consent" required>
+          <span>Согласен на обработку персональных данных для связи по заявке <!-- TODO: ссылка на политику конфиденциальности --></span>
+        </label>
+        <p class="field__err field--full" id="e-consent"></p>
+        <button class="btn btn--primary btn--wide field--full" type="submit">Записаться на услугу</button>
+        <p class="form__micro field--full">Мы свяжемся с вами, уточним детали и согласуем удобное время.</p>
+        <div class="form__ok field--full" id="form-ok" role="status" hidden>
+          <strong>Заявка отправлена.</strong> Мы свяжемся с вами по телефону, уточним детали и согласуем время. Запись подтверждается после звонка.
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__row">
+    <div class="brand"><img src="assets/img/logo.webp" alt="" width="32" height="33" loading="lazy"><span>Loskcar</span></div>
+    <p>Москва, ул. Лобачевского, 110, корп. 1</p>
+    <p class="footer__small">© Loskcar. Цены и отзывы — по данным Яндекс Карт.</p>
+  </div>
+</footer>
+
+<!-- Закреплённая кнопка записи (только на телефоне) -->
+<div class="sticky-cta" id="sticky-cta"><a class="btn btn--primary" href="#booking">Записаться на услугу</a></div>
+
+<!-- Админ-панель заявок: открывается по адресу сайта с #leads -->
+<div class="leads-admin" id="leads-admin" hidden>
+  <p><strong>Заявки на этом устройстве:</strong> <span id="leads-count">0</span></p>
+  <button class="btn btn--small" id="leads-download" type="button">Скачать CSV</button>
+  <button class="btn btn--small btn--ghost-dark" id="leads-clear" type="button">Очистить</button>
+  <button class="btn btn--small btn--ghost-dark" id="leads-close" type="button">Закрыть</button>
+</div>
+
+<!-- ПОМОЩНИК -->
+<button class="to-top" id="to-top" type="button" aria-label="Наверх" tabindex="-1">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<button class="assistant-fab" id="assistant-fab" type="button" aria-expanded="false" aria-controls="assistant">
+  <img src="assets/img/logo.webp" alt="" width="28" height="29"><span>Помощник Loskcar</span>
+</button>
+<section class="assistant" id="assistant" aria-label="Помощник Loskcar" hidden>
+  <header class="assistant__head">
+    <img src="assets/img/logo.webp" alt="" width="32" height="33">
+    <div><strong>Помощник Loskcar</strong><span>Отвечает автоматически</span></div>
+    <button class="assistant__min" id="assistant-min" type="button" aria-label="Свернуть чат">–</button>
+  </header>
+  <div class="assistant__log" id="assistant-log" aria-live="polite"></div>
+  <div class="assistant__quick" id="assistant-quick"></div>
+  <form class="assistant__input" id="assistant-form">
+    <input id="assistant-text" placeholder="Напишите вопрос…" aria-label="Сообщение помощнику" maxlength="300">
+    <button type="submit" aria-label="Отправить"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5 21 12 3 3.5 5.5 12 3 20.5Zm2.6-7.3L4.9 17l11-5-11-5 .7 3.8L12 12l-6.4 1.2Z"/></svg></button>
+  </form>
+</section>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

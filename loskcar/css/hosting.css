@@ -1,0 +1,3 @@
+/* Настройка под хостинг. 0px — обычный сервер.
+   На Netlify в углу висит плашка «Powered by Netlify»: там стоит 80px (см. deploy-netlify/css/hosting.css). */
+:root { --float-lift: 0px; }
